@@ -21,6 +21,7 @@ Hi there👋, I am Nathan, a backend developer and business analyst based in Tor
 ## Getting Started
  In my Portfolio, I have included a few projects I've worked on, ranging from frontend to backend and data analysis. You can also find my resume and contact information.
 
+## Most Used Technologies
 | Front End | Backend | Business Analysis |
 |----------|----------|----------|
 | 🌐HTML  | 🟢Node.js  | 📊Power BI  |
